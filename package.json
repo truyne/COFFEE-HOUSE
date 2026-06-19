@@ -4,6 +4,7 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
+    "postinstall": "chmod +x node_modules/.bin/* 2>/dev/null || true",
     "build": "vite build",
     "dev": "vite"
   },
@@ -86,5 +87,8 @@
     "overrides": {
       "vite": "6.3.5"
     }
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
